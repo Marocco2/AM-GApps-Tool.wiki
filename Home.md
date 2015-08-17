@@ -1,5 +1,5 @@
 # Welcome to the AM GApps Tool wiki!
 
-* Installation
+* [Installation](https://github.com/Marocco2/AM-GApps-Tool/wiki/Installation)
 * Uninstall the tool
 * FAQ
